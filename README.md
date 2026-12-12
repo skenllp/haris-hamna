@@ -6,5 +6,5 @@ Pure HTML5, CSS3 and Vanilla JavaScript. Deploy the folder as-is on Vercel (stat
 - Countdown target: `2027-01-17T11:00:00+05:30` (js/countdown.js)
 - Photo slot: replace `assets/images/couple.jpg` with Haris & Hamna's photo
 - Venue link: search link in index.html — swap for the exact Google Maps pin when available
-- Site URL: `https://haris-hamna.vercel.app/` in the meta tags is a placeholder — replace with the real domain (og:url, og:image, twitter:image, canonical)
+- Site URL: `https://haris-hamna.vercel.app/` (og:url, og:image, twitter:image, canonical in index.html)
 - Link-preview image: `og-image.jpg` (1200 × 630)
